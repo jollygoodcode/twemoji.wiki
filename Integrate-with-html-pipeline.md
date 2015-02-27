@@ -1,6 +1,6 @@
 ## Integrate with [html-pipeline](https://github.com/jch/html-pipeline)
 
-Make a filter, let it be `HTML::Pipeline::Twitter::EmojiFilter`, pass options and defaults like so:
+Create a filter `HTML::Pipeline::Twitter::EmojiFilter` that uses options passed in or defaults:
 
 ```ruby
 module HTML
@@ -21,7 +21,7 @@ module HTML
 end
 ```
 
-Include this filter in your filter chain:
+Include the new filter in your filter chain:
 
 ```ruby
 HTML::Pipeline.new [
@@ -32,16 +32,14 @@ HTML::Pipeline.new [
 ], { gfm: true, **options }
 ```
 
-Then HTML String or Nokogiri `DocumentFragment` contains emoji:
+Then if your HTML String or Nokogiri `DocumentFragment` contains emoji:
 
 ```
 I like chocolates :heart_eyes:
 ```
 
-after passing the `HTML::Pipeline::Twitter::EmojiFilter`, `:heart_eyes:` will be transformed into:
+`:heart_eyes:` will be transformed into an image tag after passing through the `HTML::Pipeline::Twitter::EmojiFilter`, :
 
 ```html
 <img class="emoji" draggable="false" alt=":heart_eyes:" src="https://twemoji.maxcdn.com/16x16/1f60d.png">
 ```
-
-attributes on `img` depends on the options you passed in.
