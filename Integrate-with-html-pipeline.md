@@ -1,6 +1,6 @@
 ## Integrate with [html-pipeline](https://github.com/jch/html-pipeline)
 
-Create a filter `HTML::Pipeline::Twitter::EmojiFilter`like so:
+Create a filter `HTML::Pipeline::Twitter::EmojiFilter` like so:
 
 ```ruby
 module HTML
