@@ -1,1 +1,6 @@
-[[Home]] | [[Integrate with html pipeline]]
+[[Home]] | [[Integrate with html pipeline]] | [Back to README.md][README] | [Bug Tracker][ISSUES]
+
+
+[README]: https://github.com/jollygoodcode/twemoji/
+
+[ISSUES]: https://github.com/jollygoodcode/twemoji/issues
