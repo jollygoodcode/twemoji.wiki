@@ -1,4 +1,4 @@
-[[Home]] | [[Integrate with html pipeline]] | [Back to README.md][README] | [Bug Tracker][ISSUES]
+[[Home]] | [[Integrate with HTML::Pipeline]] | [Back to README.md][README] | [Bug Tracker][ISSUES]
 
 
 [README]: https://github.com/jollygoodcode/twemoji/
