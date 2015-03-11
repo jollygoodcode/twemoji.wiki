@@ -4,4 +4,4 @@ __Note:__ This gem might not implement all the features available in the JavaScr
 
 Scenarios:
 
-- [[Integrate with html pipeline]]
+- [[Integrate with HTML::Pipeline]]
