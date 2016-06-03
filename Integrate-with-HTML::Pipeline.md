@@ -40,5 +40,5 @@ I like chocolates :heart_eyes:
 `:heart_eyes:` will be transformed into an image tag after passing through the `HTML::Pipeline::Twitter::EmojiFilter`:
 
 ```html
-<img class="emoji" draggable="false" alt=":heart_eyes:" src="https://twemoji.maxcdn.com/16x16/1f60d.png">
+<img class="emoji" draggable="false" alt=":heart_eyes:" src="https://twemoji.maxcdn.com/svg/1f60d.svg">
 ```
