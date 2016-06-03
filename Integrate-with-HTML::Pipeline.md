@@ -10,9 +10,8 @@ module HTML
         def call
           Twemoji.parse(doc,
             file_ext:   context[:file_ext]   || '.svg',
-            image_size: context[:image_size] || '36x36',
             class_name: context[:class_name] || 'emoji',
-            img_attr:   context[:img_attr],
+            img_attrs:  context[:img_attrs],
           )
         end
       end
