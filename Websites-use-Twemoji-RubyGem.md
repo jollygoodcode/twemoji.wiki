@@ -1,5 +1,5 @@
 List alphabetically:
 
-- [Chronicles](http://chronicl.es/)
+- [bluedoc](https://bluedoc.org)
 - [juanitofatas.com](https://juanitofatas.com)
 - [Ruby China](https://ruby-china.org/)
