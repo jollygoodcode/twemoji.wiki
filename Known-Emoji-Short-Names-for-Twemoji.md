@@ -1,3 +1,6 @@
+> short_name	The commonly-agreed upon short name for the image, as supported in campfire, GitHub etc via the :colon-syntax:
+> https://github.com/iamcal/emoji-data
+
 Generated from [emoji.json of iamcal/emoji-data](https://github.com/iamcal/emoji-data/blob/0dc97b8354bb89ca708bcee032aa37fb0c8acbad/emoji.json).
 
 ```ruby
